@@ -8,7 +8,7 @@
 
     <h2>Java Web Application</h2>
 
-    <p>Successfully Deployed Using Jenkins + Maven + Tomcat</p>
+    <p>Successfully Deployed Using Jenkins + Maven and Tomcat</p>
 
     <h3>AWS EC2 Deployment</h3>
 
